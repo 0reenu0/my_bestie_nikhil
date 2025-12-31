@@ -1,0 +1,7 @@
+# Features folder - Add your feature modules here
+# Each feature should follow clean architecture:
+# - data (repositories, data sources, models)
+# - domain (entities, use cases, repositories interfaces)
+# - presentation (providers, pages, widgets)
+
+
